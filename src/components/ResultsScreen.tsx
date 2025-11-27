@@ -32,7 +32,7 @@ const RESIZE_PRESETS = [
   { id: 'thumbnail', name: 'Thumbnail', size: '500×500' },
 ];
 
-export const ResultsScreen: React.FC<ResultsScreenProps> = ({ images: propImages, stats, onBack }) => {
+export const ResultsScreen: React.FC<ResultsScreenProps> = ({ images: propImages, onBack }) => {
   // State
   const [images, setImages] = useState(propImages)
   const [searchQuery, setSearchQuery] = useState('')
